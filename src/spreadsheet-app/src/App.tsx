@@ -584,15 +584,15 @@ function App() {
 
         <div className="export-buttons">
           <button onClick={handleExportCSV} className="export-button">
-            📄 Экспорт CSV
+            Экспорт CSV
           </button>
 
           <button onClick={handleExportJSON} className="export-button">
-            📦 Экспорт JSON
+            Экспорт JSON
           </button>
 
           <label className="import-button">
-            📂 Импорт CSV/JSON
+            Импорт CSV/JSON
             <input
               type="file"
               accept=".csv,.json"

@@ -17,3 +17,5 @@ ReactDOM.createRoot(rootElement).render(
     </Provider>
   </React.StrictMode>,
 );
+
+//было потеряно оченб много полезных коммитов из-за переноса проекта(
