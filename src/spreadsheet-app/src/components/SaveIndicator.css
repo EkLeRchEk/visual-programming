@@ -1,0 +1,23 @@
+.save-indicator {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.save-indicator.saving {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.save-indicator.saved {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.save-indicator.error {
+  background: #fee2e2;
+  color: #dc2626;
+}
