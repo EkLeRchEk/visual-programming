@@ -1,4 +1,4 @@
-import type { CellMap, CellValue } from '../services/api';
+import type { CellMap, CellStylesMap, CellValue } from '../services/api';
 
 export const getColumnLetter = (columnIndex: number): string => {
   let result = '';
@@ -123,6 +123,7 @@ export const importFromJSON = (
   cols: number;
   cells: CellMap;
   columnWidths: Record<number, number>;
+  cellStyles: CellStylesMap;
 } => {
   const parsed = JSON.parse(jsonText) as {
     name?: string;
@@ -130,6 +131,7 @@ export const importFromJSON = (
     cols?: number;
     cells?: CellMap;
     columnWidths?: Record<number, number>;
+    cellStyles?: CellStylesMap;
   };
 
   return {
@@ -138,6 +140,7 @@ export const importFromJSON = (
     cols: parsed.cols ?? 26,
     cells: parsed.cells ?? {},
     columnWidths: parsed.columnWidths ?? {},
+    cellStyles: parsed.cellStyles ?? {},
   };
 };
 

@@ -289,3 +289,286 @@
 .delete-item:hover {
   background: #fef2f2 !important;
 }
+.format-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f8fafc;
+  min-width: 1024px;
+}
+
+.format-toolbar button,
+.format-toolbar select {
+  height: 32px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: white;
+  padding: 0 10px;
+  cursor: pointer;
+}
+
+.format-toolbar input[type='color'] {
+  width: 36px;
+  height: 32px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.profile-card,
+.profile-form {
+  max-width: 520px;
+  margin: 16px 0;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.profile-form {
+  display: grid;
+  gap: 12px;
+}
+
+.profile-form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.profile-form input {
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.profile-form button {
+  height: 38px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.profile-message {
+  margin: 8px 0;
+  color: #166534;
+  font-weight: 600;
+}
+
+.profile-error {
+  margin: 8px 0;
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.app {
+  min-width: 1024px;
+}
+
+/* Сине-красная тема без emoji/стикеров */
+:root {
+  --color-bg: #f3f7ff;
+  --color-surface: #ffffff;
+  --color-surface-soft: #eef5ff;
+  --color-blue: #1d4ed8;
+  --color-blue-dark: #153e9f;
+  --color-blue-soft: #dbeafe;
+  --color-red: #dc2626;
+  --color-red-dark: #991b1b;
+  --color-red-soft: #fee2e2;
+  --color-border: #bfd2f3;
+  --color-text: #172554;
+  --color-muted: #64748b;
+  --shadow-soft: 0 12px 32px rgba(29, 78, 216, 0.12);
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.app {
+  background: linear-gradient(180deg, #f8fbff 0%, #eef5ff 100%);
+  color: var(--color-text);
+}
+
+.toolbar,
+.formula-bar,
+.format-toolbar {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: 0 2px 12px rgba(29, 78, 216, 0.06);
+}
+
+.toolbar {
+  min-height: 52px;
+}
+
+.back-button,
+.export-button,
+.import-button,
+.format-toolbar button,
+.format-toolbar select {
+  background: var(--color-blue-soft);
+  color: var(--color-blue-dark);
+  border: 1px solid #93b9f7;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.back-button:hover,
+.export-button:hover,
+.import-button:hover,
+.format-toolbar button:hover,
+.format-toolbar select:hover {
+  background: var(--color-blue);
+  color: #ffffff;
+  border-color: var(--color-blue);
+}
+
+.document-name {
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.formula-address,
+.formula-input {
+  background: #ffffff;
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+.formula-address,
+.formula-fx {
+  color: var(--color-blue-dark);
+  font-weight: 800;
+}
+
+.formula-input:focus,
+.cell-input {
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
+}
+
+.spreadsheet-container {
+  background: #ffffff;
+}
+
+.header-row,
+.corner-cell,
+.column-header,
+.row-header {
+  background: #eaf2ff;
+  color: var(--color-blue-dark);
+  border-color: var(--color-border);
+}
+
+.column-header,
+.row-header {
+  font-weight: 800;
+}
+
+.column-header:hover,
+.row-header:hover {
+  background: #dbeafe;
+}
+
+.resize-handle:hover {
+  background: var(--color-red);
+}
+
+.cell {
+  border-color: #e2ebfb;
+  color: #0f172a;
+  background: #ffffff;
+}
+
+.cell:hover {
+  background: #f8fbff;
+}
+
+.cell-selected {
+  background: #dbeafe !important;
+  border-right: 2px solid var(--color-blue);
+  border-bottom: 2px solid var(--color-red);
+}
+
+.cell-in-selection {
+  background: #eff6ff;
+}
+
+.cell-number {
+  color: var(--color-blue);
+}
+
+.cell-boolean,
+.delete-item {
+  color: var(--color-red);
+}
+
+.cell-formula {
+  color: var(--color-red-dark);
+}
+
+.context-menu {
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.context-menu-title {
+  background: #eaf2ff;
+  color: var(--color-blue-dark);
+  border-bottom-color: var(--color-border);
+}
+
+.context-menu-item {
+  color: var(--color-text);
+}
+
+.context-menu-item:hover {
+  background: var(--color-blue-soft);
+}
+
+.delete-item:hover {
+  background: var(--color-red-soft) !important;
+}
+
+.format-toolbar input[type='color'] {
+  border-color: var(--color-border);
+  border-radius: 8px;
+}
+
+.profile-card,
+.profile-form {
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.profile-form input {
+  border-color: var(--color-border);
+}
+
+.profile-form input:focus {
+  outline: 3px solid rgba(29, 78, 216, 0.16);
+  border-color: var(--color-blue);
+}
+
+.profile-form button {
+  background: linear-gradient(135deg, var(--color-blue), var(--color-red));
+}
+
+.profile-message {
+  color: var(--color-blue-dark);
+}
+
+.profile-error {
+  color: var(--color-red-dark);
+}

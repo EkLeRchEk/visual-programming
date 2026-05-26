@@ -60,6 +60,7 @@ export const saveActiveDocumentThunk = createAsyncThunk(
         cols: state.spreadsheet.cols,
         cells: state.spreadsheet.cells,
         columnWidths: state.spreadsheet.columnWidths,
+        cellStyles: state.spreadsheet.cellStyles,
       };
 
       const savedDocument = await apiService.updateDocument(activeDocument.id, { data });

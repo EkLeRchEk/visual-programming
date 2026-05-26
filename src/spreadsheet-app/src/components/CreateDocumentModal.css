@@ -91,3 +91,44 @@
 .create-button:hover {
   background: #2563eb;
 }
+/* Сине-красная модалка */
+.modal-overlay {
+  background: rgba(23, 37, 84, 0.56);
+}
+
+.modal-content {
+  border: 1px solid #bfd2f3;
+  box-shadow: 0 24px 60px rgba(29, 78, 216, 0.22);
+}
+
+.modal-content h2,
+.form-group label {
+  color: #172554;
+}
+
+.form-group input {
+  border-color: #bfd2f3;
+  color: #172554;
+}
+
+.form-group input:focus {
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
+}
+
+.cancel-button {
+  background: #dbeafe;
+  color: #153e9f;
+}
+
+.cancel-button:hover {
+  background: #bfdbfe;
+}
+
+.create-button {
+  background: linear-gradient(135deg, #1d4ed8, #dc2626);
+}
+
+.create-button:hover {
+  background: linear-gradient(135deg, #153e9f, #991b1b);
+}
